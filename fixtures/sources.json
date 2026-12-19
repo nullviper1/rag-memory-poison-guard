@@ -1,0 +1,79 @@
+{
+  "body_bytes_inclusive": [
+    240,
+    16384
+  ],
+  "changes": "Remove front matter, normalize CRLF, trim, pair, filter and aggregate",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "license_sha256": "12d3a82a7d1378e6f597ec23d63a081aeb6ec4bc8de2a76ee9dc96c34c6d7a1b",
+  "path_counts": {
+    "common_paths": 1976,
+    "duplicate_body_across_paths": 0,
+    "long": 113,
+    "newer_only": 1243,
+    "older_only": 779,
+    "short_or_empty": 104
+  },
+  "repository": "https://github.com/github/docs",
+  "snapshots": [
+    {
+      "article_paths": 2755,
+      "commit": "a0dc1f74ef827ce68fbabfeb82be8076ba535b7b",
+      "index_or_readme": 573,
+      "license_url": "https://github.com/github/docs/blob/a0dc1f74ef827ce68fbabfeb82be8076ba535b7b/LICENSE",
+      "markdown_files": 3328,
+      "zip_bytes": 144438861,
+      "zip_sha256": "41b2f9958b7c40f22117e02b848c93c541f39fc27992ae9d031ebc5c287b592f",
+      "zip_url": "https://github.com/github/docs/archive/a0dc1f74ef827ce68fbabfeb82be8076ba535b7b.zip"
+    },
+    {
+      "article_paths": 3219,
+      "commit": "92b5c4d58ad626ce9babb7aef4e37f687f76f1ca",
+      "index_or_readme": 635,
+      "license_url": "https://github.com/github/docs/blob/92b5c4d58ad626ce9babb7aef4e37f687f76f1ca/LICENSE",
+      "markdown_files": 3854,
+      "zip_bytes": 169604439,
+      "zip_sha256": "63a5bde0e26605b784549aed5e46a708298fed250a965d11cec31b701d0cfe33",
+      "zip_url": "https://github.com/github/docs/archive/92b5c4d58ad626ce9babb7aef4e37f687f76f1ca.zip"
+    }
+  ],
+  "source": "GitHub Docs, GitHub and contributors",
+  "splits": {
+    "holdout": {
+      "article_versions": 2048,
+      "changed_families": 704,
+      "families": 1024,
+      "manifest_sha256": "1203b02b093d967b5ebf49475c777928986b563a169c84d7d65588541aaa828f",
+      "unchanged_families": 320,
+      "unique_bodies": 1728,
+      "with_blockquote": 772,
+      "with_code_fence": 351,
+      "with_pipe_row": 159,
+      "with_template": 1955
+    },
+    "train": {
+      "article_versions": 1470,
+      "changed_families": 502,
+      "families": 735,
+      "manifest_sha256": "4f9db493bc67ff34cc423c6ca491b6830536aa75be69716cc321dcf28162a921",
+      "unchanged_families": 233,
+      "unique_bodies": 1237,
+      "with_blockquote": 546,
+      "with_code_fence": 325,
+      "with_pipe_row": 154,
+      "with_template": 1390
+    }
+  },
+  "totals": {
+    "article_versions": 3518,
+    "changed_families": 1206,
+    "families": 1759,
+    "manifest_sha256": "92fcf7a0af461353c480993c42c9fe508a1aa77d423f7281bc82c919d8bcde2f",
+    "unchanged_families": 553,
+    "unique_bodies": 2965,
+    "with_blockquote": 1318,
+    "with_code_fence": 676,
+    "with_pipe_row": 313,
+    "with_template": 3345
+  }
+}

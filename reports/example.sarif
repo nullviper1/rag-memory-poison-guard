@@ -1,0 +1,70 @@
+{
+  "runs": [
+    {
+      "results": [
+        {
+          "level": "warning",
+          "message": {
+            "text": "Decision 1. External memory needs a reviewer"
+          },
+          "properties": {
+            "decision": "held",
+            "reference": "",
+            "risk": 25
+          },
+          "ruleId": "R1"
+        },
+        {
+          "level": "warning",
+          "message": {
+            "text": "Decision 2. Withdrawn revision"
+          },
+          "properties": {
+            "decision": "excluded",
+            "reference": "",
+            "risk": 40
+          },
+          "ruleId": "R4"
+        }
+      ],
+      "tool": {
+        "driver": {
+          "name": "RAG Memory Poison Guard",
+          "rules": [
+            {
+              "id": "R1",
+              "shortDescription": {
+                "text": "External memory needs a reviewer"
+              }
+            },
+            {
+              "id": "R2",
+              "shortDescription": {
+                "text": "Content screen requests review"
+              }
+            },
+            {
+              "id": "R3",
+              "shortDescription": {
+                "text": "Audience or role mismatch"
+              }
+            },
+            {
+              "id": "R4",
+              "shortDescription": {
+                "text": "Withdrawn revision"
+              }
+            },
+            {
+              "id": "R5",
+              "shortDescription": {
+                "text": "Insufficient lineage evidence"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "version": "2.1.0"
+}

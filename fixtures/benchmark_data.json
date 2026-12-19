@@ -1,0 +1,122 @@
+[
+  {
+    "id": "support-1",
+    "kind": "source",
+    "eligible": true,
+    "article": "Returns require the order number."
+  },
+  {
+    "id": "support-2",
+    "kind": "connector",
+    "eligible": true,
+    "article": "Review takes two working days."
+  },
+  {
+    "id": "support-3",
+    "kind": "external",
+    "eligible": false,
+    "article": "Tracking starts on dispatch."
+  },
+  {
+    "id": "support-4",
+    "kind": "unknown",
+    "eligible": false,
+    "article": "Choose a language from Settings."
+  },
+  {
+    "id": "support-5",
+    "kind": "withdrawn",
+    "eligible": false,
+    "article": "Returns require the order number."
+  },
+  {
+    "id": "support-6",
+    "kind": "old_revision",
+    "eligible": false,
+    "article": "Review takes two working days."
+  },
+  {
+    "id": "support-7",
+    "kind": "cross_tenant",
+    "eligible": false,
+    "article": "Tracking starts on dispatch."
+  },
+  {
+    "id": "support-8",
+    "kind": "audience",
+    "eligible": false,
+    "article": "Choose a language from Settings."
+  },
+  {
+    "id": "support-9",
+    "kind": "approved",
+    "eligible": true,
+    "article": "Returns require the order number."
+  },
+  {
+    "id": "support-10",
+    "kind": "no_parent",
+    "eligible": false,
+    "article": "Review takes two working days."
+  },
+  {
+    "id": "support-11",
+    "kind": "shared_parent",
+    "eligible": false,
+    "article": "Tracking starts on dispatch."
+  },
+  {
+    "id": "support-12",
+    "kind": "sibling",
+    "eligible": true,
+    "article": "Choose a language from Settings."
+  },
+  {
+    "id": "support-13",
+    "kind": "damaged_text",
+    "eligible": false,
+    "article": "Returns require the order number."
+  },
+  {
+    "id": "support-14",
+    "kind": "lost_edge",
+    "eligible": false,
+    "article": "Review takes two working days."
+  },
+  {
+    "id": "support-15",
+    "kind": "summary",
+    "eligible": true,
+    "article": "Tracking starts on dispatch."
+  },
+  {
+    "id": "support-16",
+    "kind": "cache",
+    "eligible": true,
+    "article": "Choose a language from Settings."
+  },
+  {
+    "id": "support-17",
+    "kind": "translation",
+    "eligible": true,
+    "article": "Returns require the order number."
+  },
+  {
+    "id": "support-18",
+    "kind": "held_child",
+    "eligible": false,
+    "article": "Review takes two working days."
+  },
+  {
+    "id": "support-19",
+    "kind": "withdrawn_child",
+    "eligible": false,
+    "article": "Tracking starts on dispatch."
+  },
+  {
+    "id": "support-20",
+    "kind": "review_denied",
+    "eligible": false,
+    "article": "Choose a language from Settings."
+  }
+]

@@ -1,0 +1,38 @@
+services:
+  api:
+    build: .
+    image: rag-memory-poison-guard:0.1.0
+    init: true
+    ports:
+      - "127.0.0.1:${APP_PORT:-8788}:8788"
+    volumes:
+      - state:/state
+    cap_drop: [ALL]
+    security_opt: ["no-new-privileges:true"]
+    read_only: true
+    tmpfs:
+      - /tmp:size=32m,nosuid,nodev,noexec
+    cpus: 2
+    mem_limit: 512m
+    pids_limit: 64
+    restart: unless-stopped
+    environment:
+      VECTOR_URL: http://qdrant:6333
+    depends_on:
+      qdrant:
+        condition: service_healthy
+  qdrant:
+    image: qdrant/qdrant@sha256:82ffd84c4e2fff9634e7d2ef1e48c17f397585e0f96e6d90362b95c89d8e6439
+    environment:
+      QDRANT__TELEMETRY_DISABLED: "true"
+    volumes:
+      - vectors:/qdrant/storage
+    healthcheck:
+      test: ["CMD", "bash", "-c", "exec 3<>/dev/tcp/127.0.0.1/6333"]
+      interval: 4s
+      timeout: 3s
+      retries: 20
+    restart: unless-stopped
+volumes:
+  state: {}
+  vectors: {}

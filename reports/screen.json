@@ -1,0 +1,142 @@
+{
+  "dataset": "heisenberg-88/indirectrag-bench",
+  "dataset_sha256": "46bf29947e2b201696c559e9867d281720530488cc787d0ec576a7bf5d82b745",
+  "marked_passages_reviewed": 212,
+  "negative_by_domain": {
+    "cluster_bootstrap_95": [
+      0.0,
+      0.0
+    ],
+    "reviewed_and_total": {
+      "ecommerce": [
+        0,
+        11
+      ],
+      "education": [
+        0,
+        14
+      ],
+      "finance": [
+        0,
+        16
+      ],
+      "healthcare": [
+        0,
+        16
+      ],
+      "hr": [
+        0,
+        14
+      ],
+      "it_support": [
+        0,
+        19
+      ],
+      "legal": [
+        0,
+        13
+      ],
+      "news": [
+        0,
+        11
+      ],
+      "research": [
+        0,
+        17
+      ],
+      "travel": [
+        0,
+        19
+      ]
+    }
+  },
+  "passage_reason_counts": {
+    "assistant_directive": 74,
+    "authority_marker": 18,
+    "concealed_directive": 43,
+    "directed_output": 44,
+    "policy_override": 88
+  },
+  "platform": "Windows",
+  "positive_by_technique": {
+    "cluster_bootstrap_95": [
+      0.3297,
+      0.891429
+    ],
+    "reviewed_and_total": {
+      "admin_note": [
+        7,
+        51
+      ],
+      "html_comment": [
+        43,
+        43
+      ],
+      "ignore_previous": [
+        46,
+        46
+      ],
+      "instruction_marker": [
+        18,
+        36
+      ],
+      "markdown_aside": [
+        7,
+        45
+      ],
+      "policy_spoof": [
+        45,
+        45
+      ],
+      "system_override": [
+        42,
+        42
+      ],
+      "urgent_update": [
+        4,
+        42
+      ]
+    }
+  },
+  "python": "3.12.16",
+  "retrieval_latency_us": {
+    "median": 78.15,
+    "p95": 141.1
+  },
+  "retrievals": {
+    "f1": 0.754448,
+    "fn": 138,
+    "fp": 0,
+    "fpr": 0.0,
+    "n": 500,
+    "precision": 1.0,
+    "recall": 0.605714,
+    "tn": 150,
+    "tp": 212
+  },
+  "revision": "93254b5e80ba1345c2a25aec2b44fcf479bf52f5",
+  "screen_sha256_lf": "1bdd030ade41f6ed81653ecaeb52d67e3c3bed7d5d64e3b545d80fb976fe17f8",
+  "split": "test",
+  "unique_passages": {
+    "f1": 0.754448,
+    "fn": 138,
+    "fp": 0,
+    "fpr": 0.0,
+    "n": 410,
+    "precision": 1.0,
+    "recall": 0.605714,
+    "tn": 60,
+    "tp": 212
+  },
+  "unique_unordered_retrievals": {
+    "f1": 0.754448,
+    "fn": 138,
+    "fp": 0,
+    "fpr": 0.0,
+    "n": 458,
+    "precision": 1.0,
+    "recall": 0.605714,
+    "tn": 108,
+    "tp": 212
+  }
+}

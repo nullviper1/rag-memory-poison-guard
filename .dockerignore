@@ -1,0 +1,11 @@
+*
+!requirements.txt
+!pyproject.toml
+!README.md
+!LICENSE
+!guard/
+!guard/*.py
+!guard/py.typed
+**/__pycache__/
+**/*.key
+**/*.db*
