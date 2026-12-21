@@ -26,7 +26,7 @@ The withheld branch contains an article, a chunk, a summary and a cache entry. A
 
 [Zendesk](https://support.zendesk.com/hc/en-us/articles/8357749301658-Connecting-knowledge-sources-to-power-generative-replies-in-AI-agents) describes external sources reflecting their most recent sync. [Bedrock](https://docs.aws.amazon.com/bedrock/latest/userguide/kb-data-source-sync-ingest.html) documents a possible delay between ingestion and query visibility. [Microsoft](https://www.microsoft.com/en-us/security/blog/2026/02/10/ai-recommendation-poisoning/) observed attempts to influence persistent AI memory.
 
-[Prompt Shields](https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/content-filter-prompt-shields) evaluates document content. [Citation Lock](https://github.com/nullviper1/citation-lock) rechecks cached answer permissions. This implementation records exact revisions and parent edges for each transformation. The decision takes effect once the local withdrawal commits. Delay before the connector reports a change remains a separate operational risk.
+[Prompt Shields](https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/content-filter-prompt-shields) evaluates document content. This implementation records exact revisions and parent edges for each transformation. The decision takes effect once the local withdrawal commits. Delay before the connector reports a change remains a separate operational risk.
 
 ```mermaid
 flowchart LR
