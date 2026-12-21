@@ -87,4 +87,8 @@ python -m scripts.verify
 python scripts/evaluate.py ../rag-data
 ```
 
-The final command requires the two private source archives described in [data preparation](docs/data.md). The [screen evaluator](docs/screen.md) takes the separate pinned labeled file. CI checks committed aggregates and runs the regression and deployment suites. The repository includes source metadata, aggregate results and benign regression fixtures. MIT applies to code. Source licenses and attribution are in the data guides.
+The final command requires the two private source archives described in [data preparation](docs/data.md). The [screen evaluator](docs/screen.md) takes the separate pinned labeled file. CI checks committed aggregates and runs the regression and deployment suites. The repository includes source metadata, aggregate results and benign regression fixtures. The PolyForm Noncommercial license applies to code. Source licenses and attribution are in the data guides.
+
+## Commercial use
+
+The code is free for personal, research, educational and other noncommercial use under the [PolyForm Noncommercial License 1.0.0](LICENSE). Using it inside a company, a paid product or a paid service needs a commercial licence: message [@nullviperad](https://x.com/nullviperad) on X. Earlier releases stay under MIT.
